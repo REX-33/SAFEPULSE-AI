@@ -1,16 +1,63 @@
-# React + Vite
+# 🛡️ SafepulseAI – Advanced Health Monitoring & AI Diagnostics
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SafepulseAI is a modern, AI-powered health dashboard designed to provide real-time monitoring and predictive diagnostics. Built with a focus on visual excellence and patient care, it integrates sophisticated machine learning models with a seamless user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Key Features
 
-## React Compiler
+- **🏠 Interactive Dashboard**: Dynamic real-time monitoring of vital health metrics.
+- **🤖 AI Diagnostics**: Predictive analysis for rare diseases using custom weight-based models.
+- **💬 Doctor Chatbot**: An intelligent assistant to help patients understand symptoms and next steps.
+- **📊 Diagnostic Results**: Comprehensive visualization of health data and prediction accuracy.
+- **📂 Patient History**: Secure management and retrieval of historical patient records.
+- **🔐 Secure Authentication**: Robust user login and profile management powered by Supabase.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Backend / Auth**: [Supabase](https://supabase.com/)
+- **AI/Logic**: Custom JavaScript-based prediction models
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/REX-33/SAFEPULSE-AI.git
+cd SAFEPULSE-AI
+```
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+Create a `.env` file in the root directory and add your Supabase credentials:
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+### 4. Run the development server
+```bash
+npm run dev
+```
+
+---
+
+## 📂 Project Structure
+
+- `src/components/`: Reusable UI components.
+- `src/pages/`: Main application views (Dashboard, Login, History).
+- `src/logic/`: AI models and prediction algorithms.
+- `supabase_schema.sql`: Database structure for Supabase.
+
+---
+
+
